@@ -11,15 +11,14 @@ const SITE = {
     youtube: 'https://www.youtube.com/@TheClipSurgeonTCS',     // full link
   },
   /* false: slices hold a still frame and a clip only plays when you point at it.
-     true: all 12 clips on the clock play at once. */
+     true: all the clips on the clock play at once. */
   movingSlices: false,
-  /* The clock has two faces of 12. The first video sits at 12 o'clock.
+  /* The clock has two faces: 11 videos on AM and 12 on PM. The first video sits at 12 o'clock.
      "type" says what kind of edit it is. "shape" is 'wide' or 'square' if it isn't vertical. */
   am: [
     { id: 'golf', type: 'Real estate short' },
     { id: 'chumbaa', type: 'Portrait film' },
     { id: 'doomsday', type: 'Movie-style trailer' },
-    { id: 'graduation', type: 'Graduation film' },
     { id: 'christmas', type: 'Illustrated animation' },
     { id: 'ksh', type: 'Money explainer' },
     { id: 'pool', type: 'Action camera edit' },
