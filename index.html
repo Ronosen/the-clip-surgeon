@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Clip Surgeon</title>
+<meta name="description" content="The Clip Surgeon (TCS): video editing and motion graphics for shorts, events and brands.">
+<meta property="og:title" content="The Clip Surgeon">
+<meta property="og:description" content="Video editing and motion graphics for shorts, events and brands.">
+<meta name="theme-color" content="#06090b">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#top" aria-label="The Clip Surgeon, home"><img src="img/logo.webp" width="900" height="575" alt=""></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#craft">Craft</a><a href="#about">About</a><a class="cta" href="#contact">Contact me</a></nav>
+</header>
+
+<main id="top">
+<section class="film" id="film" aria-label="Showreel and work">
+  <div class="pin" id="pin">
+    <div class="tunnel" id="tunnel" aria-hidden="true"><div class="world" id="world"></div></div>
+    <div class="clock" id="clock">
+      <div class="dial" aria-hidden="true"><svg id="ticks" viewBox="-500 -500 1000 1000"></svg></div>
+      <div class="orbit" id="orbit" role="group" aria-label="Videos"></div>
+      <button class="play" id="play" type="button" aria-label="Play the showreel with sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5v17l14-8.5z"/></svg></button>
+    </div>
+    <div class="card" id="card"><video id="card-video" muted loop playsinline tabindex="-1"></video><p id="card-type"></p></div>
+    <div class="face" id="face">
+      <p id="label"></p>
+      <div class="ampm" role="group" aria-label="Clock face"><button type="button" aria-pressed="true" data-face="am">AM</button><button type="button" aria-pressed="false" data-face="pm">PM</button></div>
+    </div>
+    <div class="reel" id="reelbox"><video id="reel" muted loop playsinline preload="auto" aria-label="Showreel"></video>
+      <canvas id="half-a" aria-hidden="true"></canvas><canvas id="half-b" aria-hidden="true"></canvas></div>
+    <i class="blade" id="blade" aria-hidden="true"></i>
+    <div class="over" id="over">
+      <h1>Video editing and motion graphics for shorts, events and brands</h1>
+      <div><button id="watch" type="button">Watch with sound</button><a href="#work">See the work</a></div>
+    </div>
+    <span id="work"></span>
+  </div>
+</section>
+
+<section class="craft" id="craft" aria-label="What I do">
+  <div class="table">
+    <ol class="steps" id="steps">
+      <li><h2>Cut</h2><p>Pacing, punch-ins and clean joins. Every cut lands on a word, a movement or a beat.</p></li>
+      <li><h2>Colour</h2><p>Correction first, then skin tones, then a look that holds from the first shot to the last.</p></li>
+      <li><h2>Caption</h2><p>Words timed to the voice, so the video still works with the sound off.</p></li>
+      <li><h2>Animate</h2><p>Titles, logo animation and fully illustrated scenes.</p></li>
+    </ol>
+    <div class="body" aria-hidden="true"><div class="layers" id="layers">
+      <div class="layer raw"><img src="img/layer.jpg" width="720" height="1280" alt=""><svg class="wave" id="wave" viewBox="0 0 340 120" preserveAspectRatio="none"></svg></div>
+      <div class="layer col"><img src="img/layer.jpg" width="720" height="1280" alt=""></div>
+      <div class="layer cap"><p>Every cut <span>counts</span></p></div>
+      <div class="layer ani"><i></i><i></i><i></i><i></i></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="compare" id="compare">
+  <div class="wipe" id="wipe">
+    <img src="img/before.jpg" width="900" height="1600" alt="A presenter on a golf green, before titles were added" loading="lazy">
+    <img class="top" src="img/after.jpg" width="900" height="1600" alt="The same frame with a gold animated title" loading="lazy">
+    <i></i><input id="wiper" type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+  </div>
+  <div><h2 class="cut">Before and after</h2><p>The same frame, with and without the title design. Drag across it.</p></div>
+</section>
+
+<section class="about" id="about">
+  <div class="photo" id="photo" role="img" aria-label="Black and white portrait of the editor, TCS"></div>
+  <div><h2 class="cut">One editor on every frame</h2>
+  <p>I'm TCS, The Clip Surgeon. I edit in Premiere Pro and Photoshop, mostly vertical video for phones, along with full-length events. I handle the cut, the colour, the captions and the animation myself.</p>
+  <a class="go" href="#contact">Start a project</a></div>
+</section>
+
+<section class="contact" id="contact">
+  <svg class="halo" id="halo" viewBox="-500 -500 1000 1000" aria-hidden="true"></svg>
+  <div><video id="mark" muted playsinline preload="none" poster="img/logo.webp" src="media/mark.webm" aria-label="The Clip Surgeon animated logo"></video>
+    <h2 class="cut">Contact me</h2><p>I'm based in Kenya and open to relocating.</p><div class="links" id="links"></div></div>
+  <form id="brief">
+    <p class="full" id="how"></p>
+    <label>Your name<input id="b-name" name="name" autocomplete="name" required></label>
+    <label>What you need<select id="b-type" name="type"><option>Short-form or Reels</option><option>Wedding, graduation or event</option><option>Brand or product video</option><option>Podcast clips</option><option>Trailer or motion graphics</option><option>An editor for my team</option><option>Something else</option></select></label>
+    <label class="full">Message<textarea id="b-msg" name="msg" rows="4" required></textarea></label>
+    <div class="send" id="send"><output id="sent" aria-live="polite"></output></div>
+  </form>
+</section>
+</main>
+<footer><span>The Clip Surgeon</span><a href="#top">Back to the start</a></footer>
+
+<dialog id="dialog" aria-label="Video player">
+  <video id="d-video" controls playsinline></video>
+  <p id="d-type"></p>
+  <button id="d-prev" type="button" aria-label="Previous video"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button id="d-next" type="button" aria-label="Next video"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+  <button id="d-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</dialog>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
